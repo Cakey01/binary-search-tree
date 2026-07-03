@@ -3,7 +3,7 @@ export default class Tree {
     this.root = this.buildTree(arr);
   }
 
-  buildTree(arr) {
+  #buildTree(arr) {
 
   }
 
@@ -48,6 +48,6 @@ export default class Tree {
   }
 
   rebalance() {
-    
+
   }
 }
